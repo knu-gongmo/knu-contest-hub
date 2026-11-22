@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-21 13:37:37 KST",
-  "referenceToday": "2026-11-21",
-  "totalCount": 38,
-  "newOrUpdatedCount": 0,
+  "lastUpdated": "2026-11-22 12:51:18 KST",
+  "referenceToday": "2026-11-22",
+  "totalCount": 39,
+  "newOrUpdatedCount": 1,
   "items": [
     {
       "id": "knu_festa_2026",
@@ -284,6 +284,30 @@
         "현장맞춤인재"
       ],
       "summary": "[본문 분석 완료] 오늘(2026-11-04) 17:58에 본부 공지사항 270번(doc_no=1338718)으로 방금 등록된 최신 공고입니다. 12월 4일까지 게시 및 모집이 진행됩니다.",
+      "isNew": true
+    },
+    {
+      "id": "knu_main_1338820",
+      "itemType": "contest",
+      "title": "개교 80주년 기념 첨성인 대학원생 논문 경진대회 수상자 발표",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "research",
+      "categoryName": "연구·장학·학술",
+      "postedDate": "2026-11-20",
+      "postedTime": "2026-11-20",
+      "boardPeriod": "",
+      "deadline": "2026-12-04",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-20) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338820&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "12월4일마감"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-20 게시).",
       "isNew": true
     },
     {

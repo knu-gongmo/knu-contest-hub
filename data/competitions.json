@@ -1,58 +1,9 @@
 {
-  "lastUpdated": "2026-11-24 16:24:55 KST",
-  "referenceToday": "2026-11-24",
+  "lastUpdated": "2026-11-25 14:55:18 KST",
+  "referenceToday": "2026-11-25",
   "totalCount": 41,
-  "newOrUpdatedCount": 2,
+  "newOrUpdatedCount": 0,
   "items": [
-    {
-      "id": "knu_main_1338753",
-      "itemType": "campaign",
-      "title": "학생리포터 1차 전형 합격자 공고",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "campaign",
-      "categoryName": "캠페인·서포터즈·봉사",
-      "postedDate": "2026-11-10",
-      "postedTime": "2026-11-10",
-      "boardPeriod": "",
-      "deadline": "2026-11-24",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-10) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338753&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "11월24일마감"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-10 게시).",
-      "isNew": false
-    },
-    {
-      "id": "knu_main_1338752",
-      "itemType": "campaign",
-      "title": "학생홍보대사 1차 전형 합격자 공고",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "campaign",
-      "categoryName": "캠페인·서포터즈·봉사",
-      "postedDate": "2026-11-10",
-      "postedTime": "2026-11-10",
-      "boardPeriod": "",
-      "deadline": "2026-11-24",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-10) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338752&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "11월24일마감",
-        "홍보대사"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-10 게시).",
-      "isNew": true
-    },
     {
       "id": "knu_main_1338757",
       "itemType": "contest",
@@ -1082,6 +1033,55 @@
       ],
       "summary": "경북대 대학공지 공지 (2026-11-09 게시).",
       "isNew": false
+    },
+    {
+      "id": "knu_main_1338753",
+      "itemType": "campaign",
+      "title": "학생리포터 1차 전형 합격자 공고",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "campaign",
+      "categoryName": "캠페인·서포터즈·봉사",
+      "postedDate": "2026-11-10",
+      "postedTime": "2026-11-10",
+      "boardPeriod": "",
+      "deadline": "2026-11-24",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-10) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338753&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "11월24일마감"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-10 게시).",
+      "isNew": false
+    },
+    {
+      "id": "knu_main_1338752",
+      "itemType": "campaign",
+      "title": "학생홍보대사 1차 전형 합격자 공고",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "campaign",
+      "categoryName": "캠페인·서포터즈·봉사",
+      "postedDate": "2026-11-10",
+      "postedTime": "2026-11-10",
+      "boardPeriod": "",
+      "deadline": "2026-11-24",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-10) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338752&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "11월24일마감",
+        "홍보대사"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-10 게시).",
+      "isNew": true
     }
   ]
 }

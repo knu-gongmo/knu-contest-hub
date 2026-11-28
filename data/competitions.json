@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-27 14:42:01 KST",
-  "referenceToday": "2026-11-27",
-  "totalCount": 44,
+  "lastUpdated": "2026-11-28 14:20:26 KST",
+  "referenceToday": "2026-11-28",
+  "totalCount": 43,
   "newOrUpdatedCount": 0,
   "items": [
     {
@@ -311,33 +311,6 @@
       ],
       "summary": "경북대 대학공지 공지 (2026-11-26 게시).",
       "isNew": true
-    },
-    {
-      "id": "ceedin_2026_01",
-      "itemType": "contest",
-      "title": "[학생과] 2027학년도 해동과학문화재단 장학생 모집 재안내 (기한 연장)",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "학생처 학생과 · 해동과학문화재단",
-      "category": "research",
-      "categoryName": "연구·장학·학술",
-      "postedDate": "2026-10-23",
-      "postedTime": "2026-10-23 16:01",
-      "boardPeriod": "2026-10-23 ~ 2026-10-29",
-      "deadline": "2026-10-28",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "본문 지원서 제출기한: ~2026.10.28(수) 오후 6시까지 (ricjtls@knu.ac.kr)",
-      "eligibility": "화공·재료·전자·신소재·반도체·로봇·AI 전공 2~3학년 진학예정자 (소득 4분위 이내)",
-      "benefit": "1인당 연간 1,200만원 지급 (월 100만원씩 분할 지급, 졸업 시까지 지원 가능)",
-      "url": "https://knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338644&btin.appl_no=000000&menu_idx=67",
-      "tags": [
-        "10월28일마감완료",
-        "해동과학문화재단",
-        "연1200만원",
-        "공대·IT대"
-      ],
-      "summary": "[본문 분석 완료] 2026-10-23 16:01 게시(doc_no=1338644). 본문 4항 지원서 제출기한에 따라 10.28(수) 18:00에 이메일 접수가 공식 마감되었습니다.",
-      "isNew": false
     },
     {
       "id": "it_see_105565",

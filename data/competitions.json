@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-28 14:20:26 KST",
-  "referenceToday": "2026-11-28",
-  "totalCount": 43,
+  "lastUpdated": "2026-11-29 13:22:04 KST",
+  "referenceToday": "2026-11-29",
+  "totalCount": 42,
   "newOrUpdatedCount": 0,
   "items": [
     {
@@ -311,33 +311,6 @@
       ],
       "summary": "경북대 대학공지 공지 (2026-11-26 게시).",
       "isNew": true
-    },
-    {
-      "id": "it_see_105565",
-      "itemType": "contest",
-      "title": "[기초교육센터] 수요기반 교양교과목 개발 「내가 듣고 싶은 교양수업 공모전」",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "기초교육센터 (053-950-4405)",
-      "category": "research",
-      "categoryName": "연구·장학·학술",
-      "postedDate": "2026-10-07",
-      "postedTime": "2026-10-07 09:12",
-      "boardPeriod": "2026-10-07 ~ 2026-11-06",
-      "deadline": "2026-10-29",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "본문 공모기간 2026.10.01(목) ~ 10.29(목) [4주간] (게시판 노출기간 ~11.06)",
-      "eligibility": "학부 재학생 4명 이상으로 구성된 팀 (사업기간 2026.10~12 중 재학생)",
-      "benefit": "총장상·교무처장상 상장 및 장학금 수여 (신규 교양교과목 실제 개설 반영)",
-      "url": "https://knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338501&btin.appl_no=000000&menu_idx=67",
-      "tags": [
-        "10월29일본문마감",
-        "교양수업공모전",
-        "기초교육센터",
-        "총장상장학금"
-      ],
-      "summary": "[본문 분석 완료] 2026-10-07 09:12 게시(doc_no=1338501). 상단 게시기간은 11.06까지이나 본문 '나. 공모기간'은 10.01(목)~10.29(목)으로 접수가 마감되어 현재 심사 중입니다.",
-      "isNew": false
     },
     {
       "id": "knu_main_1338502",

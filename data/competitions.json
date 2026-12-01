@@ -1,84 +1,9 @@
 {
-  "lastUpdated": "2026-11-30 13:53:46 KST",
-  "referenceToday": "2026-11-30",
-  "totalCount": 42,
-  "newOrUpdatedCount": 0,
+  "lastUpdated": "2026-12-01 21:46:53 KST",
+  "referenceToday": "2026-12-01",
+  "totalCount": 43,
+  "newOrUpdatedCount": 1,
   "items": [
-    {
-      "id": "knu_main_1338777",
-      "itemType": "contest",
-      "title": "2027년도 제10기 유하푸른재단 장학생 선발 안내",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "research",
-      "categoryName": "연구·장학·학술",
-      "postedDate": "2026-11-16",
-      "postedTime": "2026-11-16",
-      "boardPeriod": "",
-      "deadline": "2026-11-30",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-16) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338777&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "11월30일마감",
-        "장학"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-16 게시).",
-      "isNew": true
-    },
-    {
-      "id": "knu_main_1338782",
-      "itemType": "contest",
-      "title": "한국고등교육재단 문우림 제6기 장학생 모집 안내",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "research",
-      "categoryName": "연구·장학·학술",
-      "postedDate": "2026-11-16",
-      "postedTime": "2026-11-16",
-      "boardPeriod": "",
-      "deadline": "2026-11-30",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-16) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338782&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "11월30일마감",
-        "장학"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-16 게시).",
-      "isNew": true
-    },
-    {
-      "id": "knu_main_1338779",
-      "itemType": "contest",
-      "title": "[교수학습센터]2026학년도 MY CTL 리워드 모집 안내",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "global",
-      "categoryName": "글로벌·대외활동",
-      "postedDate": "2026-11-16",
-      "postedTime": "2026-11-16",
-      "boardPeriod": "",
-      "deadline": "2026-11-30",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-16) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338779&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "교수학습센터",
-        "11월30일마감"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-16 게시).",
-      "isNew": true
-    },
     {
       "id": "startup_noti2_455",
       "itemType": "contest",
@@ -311,6 +236,32 @@
       ],
       "summary": "경북대 대학공지 공지 (2026-11-26 게시).",
       "isNew": true
+    },
+    {
+      "id": "knu_main_1338870",
+      "itemType": "contest",
+      "title": "[글로벌교육센터]2026년 동계(1월) 학석사(박사통합)연계과정 재학생 대상 필리핀 어학연수생 모집(수정)",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-11-27",
+      "postedTime": "2026-11-27",
+      "boardPeriod": "",
+      "deadline": "2026-12-11",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-27) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338870&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "글로벌교육센터",
+        "12월11일마감",
+        "글로벌"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-27 게시).",
+      "isNew": false
     },
     {
       "id": "knu_main_1338502",
@@ -1103,6 +1054,81 @@
       ],
       "summary": "경북대 대학공지 공지 (2026-11-11 게시).",
       "isNew": false
+    },
+    {
+      "id": "knu_main_1338777",
+      "itemType": "contest",
+      "title": "2027년도 제10기 유하푸른재단 장학생 선발 안내",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "research",
+      "categoryName": "연구·장학·학술",
+      "postedDate": "2026-11-16",
+      "postedTime": "2026-11-16",
+      "boardPeriod": "",
+      "deadline": "2026-11-30",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-16) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338777&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "11월30일마감",
+        "장학"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-16 게시).",
+      "isNew": true
+    },
+    {
+      "id": "knu_main_1338782",
+      "itemType": "contest",
+      "title": "한국고등교육재단 문우림 제6기 장학생 모집 안내",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "research",
+      "categoryName": "연구·장학·학술",
+      "postedDate": "2026-11-16",
+      "postedTime": "2026-11-16",
+      "boardPeriod": "",
+      "deadline": "2026-11-30",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-16) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338782&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "11월30일마감",
+        "장학"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-16 게시).",
+      "isNew": true
+    },
+    {
+      "id": "knu_main_1338779",
+      "itemType": "contest",
+      "title": "[교수학습센터]2026학년도 MY CTL 리워드 모집 안내",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-11-16",
+      "postedTime": "2026-11-16",
+      "boardPeriod": "",
+      "deadline": "2026-11-30",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-16) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338779&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "교수학습센터",
+        "11월30일마감"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-16 게시).",
+      "isNew": true
     }
   ]
 }

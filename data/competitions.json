@@ -1,36 +1,9 @@
 {
-  "lastUpdated": "2026-12-01 21:46:53 KST",
-  "referenceToday": "2026-12-01",
+  "lastUpdated": "2026-12-03 03:56:35 KST",
+  "referenceToday": "2026-12-03",
   "totalCount": 43,
   "newOrUpdatedCount": 1,
   "items": [
-    {
-      "id": "startup_noti2_455",
-      "itemType": "contest",
-      "title": "개교 80주년 기념 「대구·경북 대학(원)생 창업경진대회」 & 「첨성인 논문 경진대회」",
-      "orgId": "startup",
-      "orgName": "창업지원단",
-      "subOrg": "연구산학처 · 창업지원단",
-      "category": "startup",
-      "categoryName": "창업·아이디어",
-      "postedDate": "2026-11-04",
-      "postedTime": "2026-11-04 09:30",
-      "boardPeriod": "2026-11-04 ~ 2026-12-02",
-      "deadline": "2026-12-02",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "첨성인 대학원생 논문 경진대회 11.13(금) → 창업경진대회 최종 평가 및 시상식 12.02(수)",
-      "eligibility": "대구·경북 대학(원)생 창업팀 및 경북대 대학원생 연구자",
-      "benefit": "총장상 및 개교 80주년 창업경진대회 상금, 연구 페스티벌 본선 시상",
-      "url": "https://knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1338715&btin.appl_no=000000&menu_idx=166",
-      "tags": [
-        "오늘게시",
-        "개교80주년창업대회",
-        "첨성인논문대회",
-        "12월2일결선"
-      ],
-      "summary": "[본문 분석 완료] 2026-11-04 게시(doc_no=1338715). 11월 13일 첨성인 대학원생 논문 경진대회가 개최되며, 10월 12일부터 진행된 개교 80주년 창업경진대회는 12월 2일 최종 평가·시상으로 마무리됩니다.",
-      "isNew": true
-    },
     {
       "id": "swedu_oz_310",
       "itemType": "contest",
@@ -1128,6 +1101,33 @@
         "11월30일마감"
       ],
       "summary": "경북대 대학공지 공지 (2026-11-16 게시).",
+      "isNew": true
+    },
+    {
+      "id": "startup_noti2_455",
+      "itemType": "contest",
+      "title": "개교 80주년 기념 「대구·경북 대학(원)생 창업경진대회」 & 「첨성인 논문 경진대회」",
+      "orgId": "startup",
+      "orgName": "창업지원단",
+      "subOrg": "연구산학처 · 창업지원단",
+      "category": "startup",
+      "categoryName": "창업·아이디어",
+      "postedDate": "2026-11-04",
+      "postedTime": "2026-11-04 09:30",
+      "boardPeriod": "2026-11-04 ~ 2026-12-02",
+      "deadline": "2026-12-02",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "첨성인 대학원생 논문 경진대회 11.13(금) → 창업경진대회 최종 평가 및 시상식 12.02(수)",
+      "eligibility": "대구·경북 대학(원)생 창업팀 및 경북대 대학원생 연구자",
+      "benefit": "총장상 및 개교 80주년 창업경진대회 상금, 연구 페스티벌 본선 시상",
+      "url": "https://knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1338715&btin.appl_no=000000&menu_idx=166",
+      "tags": [
+        "오늘게시",
+        "개교80주년창업대회",
+        "첨성인논문대회",
+        "12월2일결선"
+      ],
+      "summary": "[본문 분석 완료] 2026-11-04 게시(doc_no=1338715). 11월 13일 첨성인 대학원생 논문 경진대회가 개최되며, 10월 12일부터 진행된 개교 80주년 창업경진대회는 12월 2일 최종 평가·시상으로 마무리됩니다.",
       "isNew": true
     }
   ]

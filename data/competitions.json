@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-03 03:56:35 KST",
-  "referenceToday": "2026-12-03",
-  "totalCount": 43,
-  "newOrUpdatedCount": 1,
+  "lastUpdated": "2026-12-04 07:38:59 KST",
+  "referenceToday": "2026-12-04",
+  "totalCount": 44,
+  "newOrUpdatedCount": 2,
   "items": [
     {
       "id": "swedu_oz_310",
@@ -237,31 +237,56 @@
       "isNew": false
     },
     {
-      "id": "knu_main_1338502",
-      "itemType": "contest",
-      "title": "[진로취업과] 서울대학교 공동 「KNU in the World Program」 (어제 서류마감·금주 발표)",
+      "id": "knu_main_1338908",
+      "itemType": "event",
+      "title": "[교수학습센터]2026학년도 2학기 대학원생을 위한 학습법 특강 - 국제 학술 발표를 위한 영어 프레젠테이션 스킬",
       "orgId": "knu_main",
       "orgName": "대학본부·학생처",
-      "subOrg": "진로취업과 (053-950-2868)",
+      "subOrg": "경북대 대학공지",
+      "category": "event",
+      "categoryName": "교내행사·특강·페스티벌",
+      "postedDate": "2026-12-03",
+      "postedTime": "2026-12-03",
+      "boardPeriod": "",
+      "deadline": "2026-12-17",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-12-03) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338908&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "교수학습센터",
+        "12월17일마감"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-12-03 게시).",
+      "isNew": true
+    },
+    {
+      "id": "knu_main_1338906",
+      "itemType": "contest",
+      "title": "[글로벌교육센터][토익]2027년 1월 1:1 전화·화상 외국어 프로그램 모집",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
       "category": "global",
       "categoryName": "글로벌·대외활동",
-      "postedDate": "2026-10-07",
-      "postedTime": "2026-10-07 09:26",
-      "boardPeriod": "2026-10-07 ~ 2026-11-06",
-      "deadline": "2026-11-03",
+      "postedDate": "2026-12-03",
+      "postedTime": "2026-12-03",
+      "boardPeriod": "",
+      "deadline": "2026-12-17",
       "deadlineTime": "18:00",
-      "scheduleDetail": "신청접수 10.21~11.03(마감) → 1차 발표 11.06(금) → 면접 11.09~11.13 → 최종발표 11.18 → 싱가포르 파견 '27.1.10~1.22",
-      "eligibility": "경북대 학부생 16명 (평점 3.0/4.3 이상, TOEIC 700 이상, '27년 2월 졸업예정자 제외)",
-      "benefit": "싱가포르 현지 프로그램 항공료·체재비 지원 및 계절학기 일반선택 3학점 인정",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338502&btin.appl_no=000000&menu_idx=67",
+      "scheduleDetail": "등록일(2026-12-03) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338906&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
       "tags": [
-        "11월3일접수마감",
-        "11월6일1차발표",
-        "싱가포르PBL",
-        "서울대1대1매칭"
+        "글로벌교육센터",
+        "토익",
+        "12월17일마감",
+        "글로벌"
       ],
-      "summary": "[본문 분석 완료] 2026-10-07 09:26 게시(doc_no=1338502). 게시판 게시기간은 ~11.06이나 본문 신청기간은 10.21(수)~11.03(화)로 어제 마감되었습니다. 11.06(금) 1차 서류 발표 및 11.09~13 면접이 진행됩니다.",
-      "isNew": false
+      "summary": "경북대 대학공지 공지 (2026-12-03 게시).",
+      "isNew": true
     },
     {
       "id": "library_book_camp_2026",

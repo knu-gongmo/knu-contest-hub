@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-04 07:38:59 KST",
+  "lastUpdated": "2026-12-04 20:54:19 KST",
   "referenceToday": "2026-12-04",
-  "totalCount": 44,
-  "newOrUpdatedCount": 2,
+  "totalCount": 45,
+  "newOrUpdatedCount": 3,
   "items": [
     {
       "id": "swedu_oz_310",
@@ -286,6 +286,32 @@
         "글로벌"
       ],
       "summary": "경북대 대학공지 공지 (2026-12-03 게시).",
+      "isNew": true
+    },
+    {
+      "id": "knu_main_1338911",
+      "itemType": "campaign",
+      "title": "2027학년도 학생홍보요원(홍보대사, 리포터) 합격자 공지",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "campaign",
+      "categoryName": "캠페인·서포터즈·봉사",
+      "postedDate": "2026-12-04",
+      "postedTime": "2026-12-04",
+      "boardPeriod": "",
+      "deadline": "2026-12-18",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-12-04) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338911&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "오늘게시",
+        "12월18일마감",
+        "홍보대사"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-12-04 게시).",
       "isNew": true
     },
     {

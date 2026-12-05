@@ -1,60 +1,9 @@
 {
-  "lastUpdated": "2026-12-04 20:54:19 KST",
-  "referenceToday": "2026-12-04",
+  "lastUpdated": "2026-12-05 13:59:32 KST",
+  "referenceToday": "2026-12-05",
   "totalCount": 45,
   "newOrUpdatedCount": 3,
   "items": [
-    {
-      "id": "swedu_oz_310",
-      "itemType": "contest",
-      "title": "[세포기질연구소] '현장 맞춤 인재 양성 휴먼스테이션' 연구·실무 프로그램 참가자 모집",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 세포기질연구소",
-      "category": "research",
-      "categoryName": "연구·장학·학술",
-      "postedDate": "2026-11-04",
-      "postedTime": "2026-11-04 17:58",
-      "boardPeriod": "2026-11-04 ~ 2026-12-04",
-      "deadline": "2026-12-04",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "공고 등록: 2026.11.04(수) 17:58 → 게시 및 모집기간: ~2026.12.04(금)",
-      "eligibility": "바이오·의생명·이공계열 현장 맞춤 연구역량 강화 희망 학부 및 대학원생",
-      "benefit": "세포기질연구소 현장 실습 교육 및 수료 특전 제공",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338718&btin.appl_no=000000&menu_idx=67",
-      "tags": [
-        "오늘17시58분게시",
-        "휴먼스테이션",
-        "세포기질연구소",
-        "현장맞춤인재"
-      ],
-      "summary": "[본문 분석 완료] 오늘(2026-11-04) 17:58에 본부 공지사항 270번(doc_no=1338718)으로 방금 등록된 최신 공고입니다. 12월 4일까지 게시 및 모집이 진행됩니다.",
-      "isNew": true
-    },
-    {
-      "id": "knu_main_1338820",
-      "itemType": "contest",
-      "title": "개교 80주년 기념 첨성인 대학원생 논문 경진대회 수상자 발표",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "research",
-      "categoryName": "연구·장학·학술",
-      "postedDate": "2026-11-20",
-      "postedTime": "2026-11-20",
-      "boardPeriod": "",
-      "deadline": "2026-12-04",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-20) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338820&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "12월4일마감"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-20 게시).",
-      "isNew": true
-    },
     {
       "id": "knu_main_1338823",
       "itemType": "event",
@@ -307,7 +256,6 @@
       "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
       "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338911&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
       "tags": [
-        "오늘게시",
         "12월18일마감",
         "홍보대사"
       ],
@@ -1179,6 +1127,57 @@
         "12월2일결선"
       ],
       "summary": "[본문 분석 완료] 2026-11-04 게시(doc_no=1338715). 11월 13일 첨성인 대학원생 논문 경진대회가 개최되며, 10월 12일부터 진행된 개교 80주년 창업경진대회는 12월 2일 최종 평가·시상으로 마무리됩니다.",
+      "isNew": true
+    },
+    {
+      "id": "swedu_oz_310",
+      "itemType": "contest",
+      "title": "[세포기질연구소] '현장 맞춤 인재 양성 휴먼스테이션' 연구·실무 프로그램 참가자 모집",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 세포기질연구소",
+      "category": "research",
+      "categoryName": "연구·장학·학술",
+      "postedDate": "2026-11-04",
+      "postedTime": "2026-11-04 17:58",
+      "boardPeriod": "2026-11-04 ~ 2026-12-04",
+      "deadline": "2026-12-04",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "공고 등록: 2026.11.04(수) 17:58 → 게시 및 모집기간: ~2026.12.04(금)",
+      "eligibility": "바이오·의생명·이공계열 현장 맞춤 연구역량 강화 희망 학부 및 대학원생",
+      "benefit": "세포기질연구소 현장 실습 교육 및 수료 특전 제공",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338718&btin.appl_no=000000&menu_idx=67",
+      "tags": [
+        "오늘17시58분게시",
+        "휴먼스테이션",
+        "세포기질연구소",
+        "현장맞춤인재"
+      ],
+      "summary": "[본문 분석 완료] 오늘(2026-11-04) 17:58에 본부 공지사항 270번(doc_no=1338718)으로 방금 등록된 최신 공고입니다. 12월 4일까지 게시 및 모집이 진행됩니다.",
+      "isNew": true
+    },
+    {
+      "id": "knu_main_1338820",
+      "itemType": "contest",
+      "title": "개교 80주년 기념 첨성인 대학원생 논문 경진대회 수상자 발표",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "research",
+      "categoryName": "연구·장학·학술",
+      "postedDate": "2026-11-20",
+      "postedTime": "2026-11-20",
+      "boardPeriod": "",
+      "deadline": "2026-12-04",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-20) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338820&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "12월4일마감"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-20 게시).",
       "isNew": true
     }
   ]

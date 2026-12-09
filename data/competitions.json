@@ -1,61 +1,9 @@
 {
-  "lastUpdated": "2026-12-08 17:53:37 KST",
-  "referenceToday": "2026-12-08",
+  "lastUpdated": "2026-12-09 17:20:58 KST",
+  "referenceToday": "2026-12-09",
   "totalCount": 41,
   "newOrUpdatedCount": 3,
   "items": [
-    {
-      "id": "knu_main_1338834",
-      "itemType": "contest",
-      "title": "[교수학습센터]제20회 별빛수기 공모전(다시 듣고 싶은 수업 에세이/숏폼 공모전) 안내",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "global",
-      "categoryName": "글로벌·대외활동",
-      "postedDate": "2026-11-24",
-      "postedTime": "2026-11-24",
-      "boardPeriod": "",
-      "deadline": "2026-12-08",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-24) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338834&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "오늘게시",
-        "교수학습센터",
-        "12월8일마감"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-24 게시).",
-      "isNew": true
-    },
-    {
-      "id": "knu_main_1338843",
-      "itemType": "contest",
-      "title": "2027학년도 1학기 한국농어촌희망재단 청년창업농장학생 신청 안내",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "startup",
-      "categoryName": "창업·아이디어",
-      "postedDate": "2026-11-24",
-      "postedTime": "2026-11-24",
-      "boardPeriod": "",
-      "deadline": "2026-12-08",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-24) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338843&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "12월8일마감",
-        "창업",
-        "장학"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-24 게시).",
-      "isNew": true
-    },
     {
       "id": "knu_main_1338849",
       "itemType": "contest",
@@ -1066,6 +1014,58 @@
         "글로벌"
       ],
       "summary": "경북대 대학공지 공지 (2026-11-23 게시).",
+      "isNew": true
+    },
+    {
+      "id": "knu_main_1338834",
+      "itemType": "contest",
+      "title": "[교수학습센터]제20회 별빛수기 공모전(다시 듣고 싶은 수업 에세이/숏폼 공모전) 안내",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-11-24",
+      "postedTime": "2026-11-24",
+      "boardPeriod": "",
+      "deadline": "2026-12-08",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-24) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338834&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "오늘게시",
+        "교수학습센터",
+        "12월8일마감"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-24 게시).",
+      "isNew": true
+    },
+    {
+      "id": "knu_main_1338843",
+      "itemType": "contest",
+      "title": "2027학년도 1학기 한국농어촌희망재단 청년창업농장학생 신청 안내",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "startup",
+      "categoryName": "창업·아이디어",
+      "postedDate": "2026-11-24",
+      "postedTime": "2026-11-24",
+      "boardPeriod": "",
+      "deadline": "2026-12-08",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-24) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338843&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "12월8일마감",
+        "창업",
+        "장학"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-24 게시).",
       "isNew": true
     }
   ]

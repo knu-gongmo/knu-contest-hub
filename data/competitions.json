@@ -1,59 +1,9 @@
 {
-  "lastUpdated": "2026-12-09 17:20:58 KST",
-  "referenceToday": "2026-12-09",
+  "lastUpdated": "2026-12-10 20:53:33 KST",
+  "referenceToday": "2026-12-10",
   "totalCount": 41,
-  "newOrUpdatedCount": 3,
+  "newOrUpdatedCount": 2,
   "items": [
-    {
-      "id": "knu_main_1338849",
-      "itemType": "contest",
-      "title": "[글로벌교육센터]★2026학년도 동계(1월) 학석사연계과정 재학생 대상 필리핀 어학연수생 모집★",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "global",
-      "categoryName": "글로벌·대외활동",
-      "postedDate": "2026-11-25",
-      "postedTime": "2026-11-25",
-      "boardPeriod": "",
-      "deadline": "2026-12-09",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-25) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338849&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "글로벌교육센터",
-        "12월9일마감",
-        "글로벌"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-25 게시).",
-      "isNew": true
-    },
-    {
-      "id": "knu_main_1338846",
-      "itemType": "contest",
-      "title": "2026 KNU 다양성 쇼츠 영상 공모전 수상자 공고",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "global",
-      "categoryName": "글로벌·대외활동",
-      "postedDate": "2026-11-25",
-      "postedTime": "2026-11-25",
-      "boardPeriod": "",
-      "deadline": "2026-12-09",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-25) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338846&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "12월9일마감"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-25 게시).",
-      "isNew": true
-    },
     {
       "id": "knu_main_1338858",
       "itemType": "contest",
@@ -1066,6 +1016,56 @@
         "장학"
       ],
       "summary": "경북대 대학공지 공지 (2026-11-24 게시).",
+      "isNew": true
+    },
+    {
+      "id": "knu_main_1338849",
+      "itemType": "contest",
+      "title": "[글로벌교육센터]★2026학년도 동계(1월) 학석사연계과정 재학생 대상 필리핀 어학연수생 모집★",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-11-25",
+      "postedTime": "2026-11-25",
+      "boardPeriod": "",
+      "deadline": "2026-12-09",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-25) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338849&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "글로벌교육센터",
+        "12월9일마감",
+        "글로벌"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-25 게시).",
+      "isNew": true
+    },
+    {
+      "id": "knu_main_1338846",
+      "itemType": "contest",
+      "title": "2026 KNU 다양성 쇼츠 영상 공모전 수상자 공고",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-11-25",
+      "postedTime": "2026-11-25",
+      "boardPeriod": "",
+      "deadline": "2026-12-09",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-11-25) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338846&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "12월9일마감"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-11-25 게시).",
       "isNew": true
     }
   ]

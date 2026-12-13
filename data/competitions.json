@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-12 21:48:06 KST",
-  "referenceToday": "2026-12-12",
-  "totalCount": 40,
+  "lastUpdated": "2026-12-13 19:37:27 KST",
+  "referenceToday": "2026-12-13",
+  "totalCount": 39,
   "newOrUpdatedCount": 0,
   "items": [
     {
@@ -210,33 +210,6 @@
       ],
       "summary": "경북대 대학공지 공지 (2026-12-11 게시).",
       "isNew": true
-    },
-    {
-      "id": "ai_bootcamp_sjsu_105733",
-      "itemType": "contest",
-      "title": "[AI부트캠프사업단] 2026 글로벌 AI부트캠프 미국 실리콘밸리(산호세주립대 SJSU) 3주 해외연수 모집",
-      "orgId": "bootcamp",
-      "orgName": "로봇·AI·반도체·항공드론 사업단",
-      "subOrg": "경북대 AI부트캠프사업단 (복지관 312호)",
-      "category": "global",
-      "categoryName": "글로벌·대외활동",
-      "postedDate": "2026-10-22",
-      "postedTime": "2026-10-22 14:30",
-      "boardPeriod": "2026-10-22 ~ 2026-11-18",
-      "deadline": "2026-11-12",
-      "deadlineTime": "24:00",
-      "scheduleDetail": "PDF 이메일 접수 ~11.12(목) 24:00 → 면접 11.17(화) → 발표 11.18(수) → 실리콘밸리 파견 '27.01.04~01.22(3주)",
-      "eligibility": "AI부트캠프 중·고급 이수자(또는 2026-2학기 이수 예정자) 중 공인영어성적(TOEIC 750 / OPIc IM2 등) 보유 학부생 10명",
-      "benefit": "미국 산호세주립대(SJSU) 교육비·숙박비·공항이동·실리콘밸리 기업투어·여행자보험 사업단 전액 지원",
-      "url": "https://see.knu.ac.kr/eng/content/board/notice.html?pg=vv&fidx=105733",
-      "tags": [
-        "AI부트캠프",
-        "실리콘밸리해외연수",
-        "11월12일마감",
-        "산호세주립대"
-      ],
-      "summary": "[본문 분석 완료] 2026-10-22 게시(fidx=105733). 본문 2번 항목인 미국 산호세주립대(SJSU) 3주 해외연수(10명 선발)는 11.12(목) 24:00까지 이메일(aibootcamp@knu.ac.kr)로 서류를 접수합니다.",
-      "isNew": false
     },
     {
       "id": "aerodrone_105721",

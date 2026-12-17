@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-16 19:28:51 KST",
-  "referenceToday": "2026-12-16",
-  "totalCount": 39,
+  "lastUpdated": "2026-12-17 12:46:57 KST",
+  "referenceToday": "2026-12-17",
+  "totalCount": 38,
   "newOrUpdatedCount": 0,
   "items": [
     {
@@ -284,33 +284,6 @@
         "장학"
       ],
       "summary": "경북대 대학공지 공지 (2026-12-15 게시).",
-      "isNew": true
-    },
-    {
-      "id": "swedu_talk_2026",
-      "itemType": "event",
-      "title": "[진로취업과·대학원혁신] 이차전지 · 조선 · 방산 분야 실시간 직무교육 특강 (학부생 가능)",
-      "orgId": "knucube",
-      "orgName": "진로취업·도서관·CUBE",
-      "subOrg": "진로취업과 (053-950-2872)",
-      "category": "event",
-      "categoryName": "교내행사·특강·페스티벌",
-      "postedDate": "2026-11-02",
-      "postedTime": "2026-11-02 11:22",
-      "boardPeriod": "2026-11-02 ~ 2026-11-27",
-      "deadline": "2026-11-16",
-      "deadlineTime": "19:00",
-      "scheduleDetail": "이차전지 트랙: 11.16(월)~11.20(금) 19:00~22:00 / 조선·방산 트랙: 11.23(월)~11.27(금) 19:00~22:00",
-      "eligibility": "경북대 대학원생 및 학부생 누구나 수강 가능 (온라인 실시간 Zoom)",
-      "benefit": "이차전지·조선·방산 산업현황, 기술동향, 기업이슈 및 실전 직무이해 집중 특강",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338695&btin.appl_no=000000&menu_idx=67",
-      "tags": [
-        "이차전지직무특강",
-        "조선방산특강",
-        "학부생수강가능",
-        "11월16일개강"
-      ],
-      "summary": "[본문 분석 완료] 2026-11-02 11:22 게시(doc_no=1338695). 본문 첫 줄에 '학부생도 수강가능합니다'가 명시되어 있으며, 11.16~20(이차전지), 11.23~27(조선방산) 야간 실시간 Zoom으로 진행됩니다.",
       "isNew": true
     },
     {

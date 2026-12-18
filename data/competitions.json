@@ -1,61 +1,9 @@
 {
-  "lastUpdated": "2026-12-17 12:46:57 KST",
-  "referenceToday": "2026-12-17",
-  "totalCount": 38,
+  "lastUpdated": "2026-12-18 11:59:43 KST",
+  "referenceToday": "2026-12-18",
+  "totalCount": 37,
   "newOrUpdatedCount": 0,
   "items": [
-    {
-      "id": "knu_main_1338908",
-      "itemType": "event",
-      "title": "[교수학습센터]2026학년도 2학기 대학원생을 위한 학습법 특강 - 국제 학술 발표를 위한 영어 프레젠테이션 스킬",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "event",
-      "categoryName": "교내행사·특강·페스티벌",
-      "postedDate": "2026-12-03",
-      "postedTime": "2026-12-03",
-      "boardPeriod": "",
-      "deadline": "2026-12-17",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-12-03) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338908&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "교수학습센터",
-        "12월17일마감"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-12-03 게시).",
-      "isNew": false
-    },
-    {
-      "id": "knu_main_1338906",
-      "itemType": "contest",
-      "title": "[글로벌교육센터][토익]2027년 1월 1:1 전화·화상 외국어 프로그램 모집",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "global",
-      "categoryName": "글로벌·대외활동",
-      "postedDate": "2026-12-03",
-      "postedTime": "2026-12-03",
-      "boardPeriod": "",
-      "deadline": "2026-12-17",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-12-03) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338906&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "글로벌교육센터",
-        "토익",
-        "12월17일마감",
-        "글로벌"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-12-03 게시).",
-      "isNew": false
-    },
     {
       "id": "knu_main_1338911",
       "itemType": "campaign",
@@ -285,31 +233,6 @@
       ],
       "summary": "경북대 대학공지 공지 (2026-12-15 게시).",
       "isNew": true
-    },
-    {
-      "id": "knu_main_1338708",
-      "itemType": "contest",
-      "title": "2027학년도 관정재단 장학생(학부생) 선발 안내_26.11.20.(금) 18:00",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "research",
-      "categoryName": "연구·장학·학술",
-      "postedDate": "2026-11-03",
-      "postedTime": "2026-11-03",
-      "boardPeriod": "",
-      "deadline": "2026-11-17",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "등록일(2026-11-03) 기준 안내 공고",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338708&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
-      "tags": [
-        "11월17일마감",
-        "장학"
-      ],
-      "summary": "경북대 대학공지 공지 (2026-11-03 게시).",
-      "isNew": false
     },
     {
       "id": "aerodrone_coshow_105348",
@@ -978,6 +901,58 @@
         "글로벌"
       ],
       "summary": "경북대 대학공지 공지 (2026-11-27 게시).",
+      "isNew": false
+    },
+    {
+      "id": "knu_main_1338908",
+      "itemType": "event",
+      "title": "[교수학습센터]2026학년도 2학기 대학원생을 위한 학습법 특강 - 국제 학술 발표를 위한 영어 프레젠테이션 스킬",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "event",
+      "categoryName": "교내행사·특강·페스티벌",
+      "postedDate": "2026-12-03",
+      "postedTime": "2026-12-03",
+      "boardPeriod": "",
+      "deadline": "2026-12-17",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-12-03) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338908&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "교수학습센터",
+        "12월17일마감"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-12-03 게시).",
+      "isNew": false
+    },
+    {
+      "id": "knu_main_1338906",
+      "itemType": "contest",
+      "title": "[글로벌교육센터][토익]2027년 1월 1:1 전화·화상 외국어 프로그램 모집",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-12-03",
+      "postedTime": "2026-12-03",
+      "boardPeriod": "",
+      "deadline": "2026-12-17",
+      "deadlineTime": "18:00",
+      "scheduleDetail": "등록일(2026-12-03) 기준 안내 공고",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=&btin.bbs_cde=&btin.doc_no=1338906&btin.appl_no=000000&btin.page=/>&btin.search_type=&btin.search_text=&popupDeco=&btin.note_div=row&menu_idx=67",
+      "tags": [
+        "글로벌교육센터",
+        "토익",
+        "12월17일마감",
+        "글로벌"
+      ],
+      "summary": "경북대 대학공지 공지 (2026-12-03 게시).",
       "isNew": false
     }
   ]

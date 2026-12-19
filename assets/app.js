@@ -60,6 +60,7 @@ function normalizeItem(raw) {
     boardPeriod: str("boardPeriod"),
     deadline,
     deadlineTime: str("deadlineTime"),
+    deadlineEstimated: raw.deadlineEstimated === true,
     scheduleDetail: str("scheduleDetail"),
     eligibility: str("eligibility"),
     benefit: str("benefit"),
@@ -958,8 +959,12 @@ function getPostedDateAnalysis(postedDateStr, postedTimeStr) {
   };
 }
 
-function formatDDayBadge(deadlineStr) {
-  const days = getDaysLeft(deadlineStr);
+// 본문에서 접수 마감을 찾지 못한 공고는 날짜를 단정하지 않고 '원문 확인'으로 표시
+function formatDDayBadge(item) {
+  const days = getDaysLeft(item.deadline);
+  if (item.deadlineEstimated) {
+    return { label: days < 0 ? "게시 종료" : "원문 확인", classes: "bg-slate-100 text-slate-600 border border-slate-200", progress: 0 };
+  }
   if (days < 0) {
     return { label: `본문마감 (D+${Math.abs(days)})`, classes: "bg-slate-100 text-slate-500 border border-slate-200", progress: 100 };
   }
@@ -993,7 +998,7 @@ function renderMetrics() {
 
   const urgentCount = state.competitions.filter(item => {
     const d = getDaysLeft(item.deadline);
-    return d >= 0 && d <= 7;
+    return !item.deadlineEstimated && d >= 0 && d <= 7;
   }).length;
 
   if (totalEl) totalEl.textContent = String(state.competitions.length);
@@ -1086,7 +1091,7 @@ function getFilteredCompetitions() {
       if (state.subPreset === "contest" && itemType !== "contest") return false;
       if (state.subPreset === "event" && itemType !== "event") return false;
       if (state.subPreset === "campaign" && itemType !== "campaign") return false;
-      if (state.subPreset === "urgent" && (getDaysLeft(item.deadline) < 0 || getDaysLeft(item.deadline) > 10)) return false;
+      if (state.subPreset === "urgent" && (item.deadlineEstimated || getDaysLeft(item.deadline) < 0 || getDaysLeft(item.deadline) > 10)) return false;
       if (state.subPreset === "major" && !["hackathon", "capstone", "startup"].includes(item.category)) return false;
 
       if (state.searchQuery.trim() !== "") {
@@ -1165,11 +1170,11 @@ function renderContestGrid() {
   grid.innerHTML = filtered.map(item => {
     const itemType = item.itemType || (item.category === "event" ? "event" : item.category === "campaign" ? "campaign" : "contest");
     const theme = TYPE_THEME[itemType] || TYPE_THEME.contest;
-    const dday = formatDDayBadge(item.deadline);
+    const dday = formatDDayBadge(item);
     const postedInfo = getPostedDateAnalysis(item.postedDate, item.postedTime);
     const isBookmarked = state.bookmarks.has(item.id);
     const bmCls = isBookmarked ? "text-rose-600 fill-rose-600" : "text-slate-400 hover:text-slate-800";
-    const deadlineDisplay = item.deadlineTime ? `${item.deadline} (${item.deadlineTime} 마감)` : `${item.deadline} 까지`;
+    const deadlineDisplay = item.deadlineEstimated ? "원문에서 확인" : item.deadlineTime ? `${item.deadline} (${item.deadlineTime} 마감)` : `${item.deadline} 까지`;
     const scheduleDisplay = item.scheduleDetail || `${item.postedDate} 게시 ~ ${item.deadline} 마감`;
 
     return `
@@ -1295,7 +1300,7 @@ function openDetailModal(id) {
   if (!item) return;
   state.activeModalItemId = id;
 
-  const dday = formatDDayBadge(item.deadline);
+  const dday = formatDDayBadge(item);
   document.getElementById("modal-org-badge").textContent = item.orgName;
   document.getElementById("modal-cat-badge").textContent = item.categoryName;
   const ddayEl = document.getElementById("modal-dday-badge");
@@ -1307,7 +1312,7 @@ function openDetailModal(id) {
   document.getElementById("modal-suborg").textContent = item.subOrg;
   const postedEl = document.getElementById("modal-posted-analysis");
   if (postedEl) postedEl.textContent = postedInfo.detail;
-  document.getElementById("modal-dates").textContent = `${item.deadline} ${item.deadlineTime ? item.deadlineTime + ' 마감' : '마감'} (${dday.label})`;
+  document.getElementById("modal-dates").textContent = item.deadlineEstimated ? "원문에서 확인" : `${item.deadline} ${item.deadlineTime ? item.deadlineTime + ' 마감' : '마감'} (${dday.label})`;
   const bpEl = document.getElementById("modal-board-period");
   if (bpEl) bpEl.textContent = item.boardPeriod || `${item.postedDate} ~ ${item.deadline}`;
   const schedEl = document.getElementById("modal-schedule-detail");
@@ -1376,7 +1381,7 @@ function renderCalendarView() {
   }
   for (let day = 1; day <= daysInMonth; day++) {
     const dateStr = `${ym}-${String(day).padStart(2, "0")}`;
-    const matches = state.competitions.filter(c => c.deadline === dateStr);
+    const matches = state.competitions.filter(c => !c.deadlineEstimated && c.deadline === dateStr);
     const isToday = dateStr === TODAY_STR;
     const isSelected = state.selectedCalendarDate === dateStr;
 
@@ -1407,8 +1412,8 @@ function renderCalendarView() {
   });
 
   const listItems = state.selectedCalendarDate
-    ? state.competitions.filter(c => c.deadline === state.selectedCalendarDate)
-    : state.competitions.filter(c => c.deadline.startsWith(ym)).sort((a, b) => a.deadline.localeCompare(b.deadline));
+    ? state.competitions.filter(c => !c.deadlineEstimated && c.deadline === state.selectedCalendarDate)
+    : state.competitions.filter(c => !c.deadlineEstimated && c.deadline.startsWith(ym)).sort((a, b) => a.deadline.localeCompare(b.deadline));
 
   if (sideTitle) {
     sideTitle.textContent = state.selectedCalendarDate
@@ -1423,7 +1428,7 @@ function renderCalendarView() {
     sideList.innerHTML = `<div class="text-xs text-slate-400 py-8 text-center">선택한 날짜에 마감되는 일정이 없습니다.</div>`;
   } else {
     sideList.innerHTML = listItems.map(item => {
-      const dday = formatDDayBadge(item.deadline);
+      const dday = formatDDayBadge(item);
       return `
         <div data-cal-item="${esc(item.id)}" class="cal-item-card p-3.5 rounded-2xl bg-white border border-slate-200 hover:border-rose-500 cursor-pointer transition space-y-1">
           <div class="flex items-center justify-between gap-2">

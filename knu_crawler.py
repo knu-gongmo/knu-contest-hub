@@ -48,6 +48,29 @@ def is_allowed_link(url: str) -> bool:
         host == h or host.endswith("." + h) for h in ALLOWED_LINK_HOSTS
     )
 
+
+def normalize_wbbs_url(url: str) -> str:
+    """
+    대학공지 목록은 bbs_cde가 비어 있고 btin.page=/> 가 섞인 깨진 링크를 내보낸다.
+    그대로 열면 '페이지를 찾을 수 없습니다'가 나오므로 게시판 번호를 채워 다시 만든다.
+    정상 링크(다른 게시판 포함)는 그대로 돌려준다.
+    """
+    parsed = urlparse(url)
+    if not parsed.path.endswith("/btin/viewBtin.action"):
+        return url
+    q = parse_qs(parsed.query)
+    doc_no = q.get("btin.doc_no", [""])[0]
+    bbs_cde = q.get("btin.bbs_cde", [""])[0] or q.get("bbs_cde", [""])[0]
+    if not doc_no.isdigit() or (bbs_cde and "/>" not in url):
+        return url
+    bbs_cde = bbs_cde or "1"
+    appl_no = q.get("btin.appl_no", ["000000"])[0]
+    return (
+        "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action"
+        f"?bbs_cde={bbs_cde}&btin.bbs_cde={bbs_cde}&btin.doc_no={doc_no}"
+        f"&btin.appl_no={appl_no}&menu_idx=67"
+    )
+
 # ---------------------------------------------------------------------------
 # 1. 키워드 필터 및 3대 독립 유형(contest / event / campaign) 자동 분류 규칙
 # ---------------------------------------------------------------------------
@@ -231,95 +254,97 @@ def normalize_date_token(year: int, month: int, day: int) -> Optional[str]:
         return None
 
 
-def parse_korean_date_range_or_deadline(text: str, posted_date_str: str) -> Tuple[str, str, str]:
-    """
-    공지사항 본문 및 제목에서 실제 '신청/접수/모집/제출/서류접수/공모' 마감일과 마감시각, 일정 요약을 정밀 추출합니다.
-    반환값: (deadline_yyyy_mm_dd, deadline_hh_mm, schedule_detail)
-    """
+# 접수 마감을 뜻하는 항목 이름. 근로기간·수업기간·게시기간 등은 일부러 제외한다.
+DEADLINE_LABEL_RE = re.compile(
+    r"(?:신청|접수|모집|공모|제출|응모|지원)\s*(?:서류?\s*)?(?:마감일?|기한|기간|일정|일시)"
+    r"|(?:서류|원서|지원서|신청서|선착순)\s*(?:접수|제출)"
+    r"|(?:신청|접수|제출)\s*[:：]"
+)
+# 연도가 있으면 . - / 년, 연도가 없으면 . / 월 만 허용 (전화번호 오인 방지)
+DATE_TOKEN_RE = re.compile(
+    r"(?<![\d.])(?:(?:(20\d{2})|['’‘](\d{2}))\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})"
+    r"|(\d{1,2})\s*[./월]\s*(\d{1,2}))(?!\d)"
+)
+RANGE_MARK_RE = re.compile(r"[~∼〜～–]|부터|\s-\s")
+TIME_RE = re.compile(r"(오후|오전)?\s*(\d{1,2})\s*(?::\s*(\d{2})|시(?!간)(?:\s*(\d{1,2})\s*분)?)")
+
+
+def _dates_in(segment: str, base: datetime.date) -> List[Tuple[datetime.date, int, int]]:
+    """segment 안의 날짜를 (날짜, 시작, 끝) 순서대로 반환. 생략된 연도는 앞 날짜나 등록일에서 추정."""
+    found = []
+    prev = base
+    for m in DATE_TOKEN_RE.finditer(segment):
+        y4, y2, m1, d1, m2, d2 = m.groups()
+        explicit = y4 or y2
+        year = int(y4) if y4 else 2000 + int(y2) if y2 else prev.year
+        iso = normalize_date_token(year, int(m1 or m2), int(d1 or d2))
+        if not iso:
+            continue
+        date = datetime.date.fromisoformat(iso)
+        # 12월 공고의 "1. 20." 처럼 해를 넘긴 경우 (반년 넘게 과거면 다음 해로 본다)
+        if not explicit and (prev - date).days > 180:
+            nxt = normalize_date_token(year + 1, date.month, date.day)
+            date = datetime.date.fromisoformat(nxt) if nxt else date
+        found.append((date, m.start(), m.end()))
+        prev = date
+    return found
+
+
+def _deadline_in(segment: str, base: datetime.date) -> Optional[Tuple[datetime.date, str]]:
+    """'시작 ~ 끝' 이면 끝, 단일 날짜면 그 날짜를 마감으로 본다. '부터'만 있으면 마감이 아니다."""
+    dates = _dates_in(segment, base)
+    if not dates:
+        return None
+    pick = 0
+    if len(dates) > 1:
+        gap = segment[dates[0][2]:dates[1][1]]
+        if len(gap) <= 40 and RANGE_MARK_RE.search(gap):
+            pick = 1
+    date, _, end = dates[pick]
+    tail = segment[end:dates[pick + 1][1] if len(dates) > pick + 1 else end + 30][:30]
+    if pick == 0 and re.match(r"[\s.]*(?:\([^)]*\))?\s*(?:(?:오전|오후)?\s*\d{1,2}\s*[:시]\s*\d{0,2}\s*)?(?:부터|[~∼～]\s*(?!\d))", tail):
+        return None
+    time_str = ""
+    tm = TIME_RE.search(tail)
+    if tm:
+        hh, mm = int(tm.group(2)), int(tm.group(3) or tm.group(4) or 0)
+        if tm.group(1) == "오후" and hh < 12:
+            hh += 12
+        if (0 <= hh <= 23 and 0 <= mm <= 59) or (hh == 24 and mm == 0):
+            time_str = f"{hh:02d}:{mm:02d}"
+    return date, time_str
+
+
+def find_deadline(text: str, posted_date_str: str) -> Optional[Tuple[str, str, str]]:
+    """본문에 적힌 접수 마감을 찾는다. 못 찾으면 None (임의 날짜를 만들지 않는다)."""
     try:
-        base_date = datetime.date.fromisoformat(posted_date_str[:10])
+        base = datetime.date.fromisoformat(posted_date_str[:10])
     except ValueError:
-        base_date = get_today_kst()
+        base = get_today_kst()
 
-    default_year = base_date.year
-    deadline_time = "18:00"
-    schedule_lines = []
-
-    # 1) 본문 줄 단위 분석: '신청기한', '접수기간', '모집기간', '공모기간', '제출기한', '서류접수', '추가 신청 기간' 우선 탐색
-    priority_labels = [
-        "신청기한", "신청 기한", "신청기간", "신청 기간", "추가 신청 기간", "추가신청기간",
-        "접수기간", "접수 기간", "모집기간", "모집 기간", "공모기간", "공모 기간",
-        "제출기한", "지원서 제출기한", "서류접수", "신청:"
-    ]
-
-    lines = [ln.strip() for ln in re.split(r"[\r\n]+", text) if ln.strip()]
-    target_segments = []
-
-    for idx, ln in enumerate(lines):
-        if any(lbl in ln for lbl in priority_labels):
-            segment = ln
-            if idx + 1 < len(lines) and len(lines[idx + 1]) < 80:
-                segment += " " + lines[idx + 1]
-            target_segments.append(segment)
-        if any(k in ln for k in ["신청", "접수", "모집", "심사", "발표", "본선", "개최", "일정", "전시"]):
-            if 6 <= len(ln) <= 110 and len(schedule_lines) < 3:
-                schedule_lines.append(ln)
-
-    search_pool = target_segments + [lines[0] if lines else text[:200], text]
-
-    # 시간 추출 (예: 18:00, 16:00, 15시, 오후 6시)
-    for seg in search_pool:
-        m_time = re.search(r"(\d{1,2})\s*:\s*(\d{2})", seg)
-        if m_time:
-            hh, mm = int(m_time.group(1)), int(m_time.group(2))
-            if 0 <= hh <= 23 and 0 <= mm <= 59:
-                deadline_time = f"{hh:02d}:{mm:02d}"
-                break
-        m_kor_time = re.search(r"(오후|오전)?\s*(\d{1,2})\s*시", seg)
-        if m_kor_time:
-            ampm, hh = m_kor_time.group(1), int(m_kor_time.group(2))
-            if ampm == "오후" and hh < 12:
-                hh += 12
-            if 0 <= hh <= 23:
-                deadline_time = f"{hh:02d}:00"
-                break
-
-    # 날짜 추출 정규식:
-    # A) 범위의 끝 날짜: ~ 2026. 11. 15. 또는 ~ 11. 6.(금) 또는 - 2026. 11. 6.(금)
-    for seg in search_pool:
-        # 1) ~ YYYY. MM. DD
-        m_range_full = re.findall(
-            r"[~\-∼∼]\s*(?:\'?(\d{2,4})\s*[.\-/년]\s*)?(\d{1,2})\s*[.\-/월]\s*(\d{1,2})",
-            seg
-        )
-        if m_range_full:
-            # 첫 번째 유효한 마감일 선택 (단, '단과대학→학생과' 같은 예외 문구 제외)
-            for y_str, m_str, d_str in m_range_full:
-                y = int(y_str) if y_str else default_year
-                if y < 100:
-                    y += 2000
-                m, d = int(m_str), int(d_str)
-                iso = normalize_date_token(y, m, d)
-                if iso:
-                    sched = " / ".join(schedule_lines)[:140] if schedule_lines else f"접수 마감: {iso} {deadline_time}"
-                    return iso, deadline_time, sched
-
-        # 2) 단일 날짜 + '까지' 또는 '마감': 2026. 11. 6.(금) 18:00까지 / 11월 6일 마감
-        m_until = re.search(
-            r"(?:(202\d)\s*[.\-/년]\s*)?(\d{1,2})\s*[.\-/월]\s*(\d{1,2})\s*[일.]?\s*(?:\([^)]+\))?\s*(?:\d{1,2}[:시][^\n]{0,12})?(?:까지|마감)",
-            seg
-        )
-        if m_until:
-            y = int(m_until.group(1)) if m_until.group(1) else default_year
-            m, d = int(m_until.group(2)), int(m_until.group(3))
-            iso = normalize_date_token(y, m, d)
-            if iso:
-                sched = " / ".join(schedule_lines)[:140] if schedule_lines else f"접수 마감: {iso} {deadline_time}"
-                return iso, deadline_time, sched
-
-    # 기본값: 등록일 + 14일
-    fallback_iso = (base_date + datetime.timedelta(days=14)).isoformat()
-    return fallback_iso, deadline_time, f"등록일({posted_date_str[:10]}) 기준 안내 공고"
+    lines = [" ".join(ln.split()) for ln in re.split(r"[\r\n]+", text) if ln.strip()]
+    best = None
+    best_label = ""
+    for idx, line in enumerate(lines):
+        if line.startswith("※"):
+            continue
+        m = DEADLINE_LABEL_RE.search(line)
+        if not m:
+            continue
+        segment = line[m.end():]
+        # 항목 이름과 날짜가 다른 줄로 나뉜 경우에만 바로 다음 줄을 붙인다
+        if not _dates_in(segment, base) and len(segment.strip(" :：")) <= 20 and idx + 1 < len(lines):
+            segment += " " + lines[idx + 1]
+        hit = _deadline_in(segment, base)
+        if not hit or hit[0] < base:
+            continue
+        label = re.sub(r"\s", "", m.group(0)).rstrip(":：")
+        # 같은 항목이 여러 번 나오면(1차/2차 과정 등) 가장 늦은 마감을 쓴다
+        if best is None or (label == best_label and hit[0] > best[0]):
+            best, best_label = (hit[0], hit[1], line), best_label or label
+    if best is None:
+        return None
+    return best[0].isoformat(), best[1], best[2][:140]
 
 
 def extract_Structured_fields_from_body(body_text: str, default_elig: str, default_benefit: str) -> Tuple[str, str]:
@@ -329,11 +354,11 @@ def extract_Structured_fields_from_body(body_text: str, default_elig: str, defau
 
     for line in re.split(r"[\r\n]+", body_text):
         clean = " ".join(line.split())
-        if any(k in clean for k in ["참가대상", "신청대상", "지원자격", "지원 자격", "모집대상", "참가자격", "선발인원"]):
+        if re.search(r"[:：]", clean) and any(k in clean for k in ["참가대상", "신청대상", "지원자격", "지원 자격", "모집대상", "참가자격", "선발인원"]):
             val = re.sub(r"^.*?[대상|자격|인원]\s*[:：]\s*", "", clean)
             if 4 <= len(val) <= 90:
                 elig = val
-        if any(k in clean for k in ["시 상", "시상", "활동 수당", "활동수당", "장학금액", "사업화 지원금", "지원내용", "혜택"]):
+        if re.search(r"[:：]", clean) and any(k in clean for k in ["시 상", "시상", "활동 수당", "활동수당", "장학금액", "사업화 지원금", "지원내용", "혜택"]):
             val = re.sub(r"^.*?[시상|수당|금액|내용|혜택]\s*[:：]\s*", "", clean)
             if 4 <= len(val) <= 95:
                 benefit = val
@@ -350,7 +375,9 @@ def fetch_and_analyze_notice_detail(url: str, fallback_posted: str, title: str, 
         "postedTime": fallback_posted,
         "boardPeriod": "",
         "deadline": "",
-        "deadlineTime": "18:00",
+        "deadlineTime": "",
+        "deadlineEstimated": True,
+        "ok": False,
         "scheduleDetail": "",
         "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
         "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
@@ -362,6 +389,9 @@ def fetch_and_analyze_notice_detail(url: str, fallback_posted: str, title: str, 
         if resp.encoding and resp.encoding.lower() == "iso-8859-1":
             resp.encoding = resp.apparent_encoding
         soup = BeautifulSoup(resp.text, "lxml")
+        # 대학공지 오류 페이지는 HTTP 200으로 오므로 본문 영역이 있는지로 판별한다
+        if "viewBtin.action" in url and not soup.select_one(".board_view"):
+            raise ValueError("공지 본문이 없는 오류 페이지")
         page_text = soup.get_text("\n", strip=True)
 
         # 1. 등록일시 정밀 추출 (예: 등록일 2026-10-29 10:31 또는 | 2026-11-03 |)
@@ -383,15 +413,19 @@ def fetch_and_analyze_notice_detail(url: str, fallback_posted: str, title: str, 
             info["boardPeriod"] = " ".join(m_period.group(1).split())
 
         # 3. 본문 영역 텍스트 추출
-        body_el = soup.select_one(".board_view, .view_cont, #bo_v_atc, .bbs_view, article")
+        # 앞쪽일수록 순수 본문 영역 (쉼표로 묶으면 문서 순서대로 잡혀 제목까지 섞임)
+        body_el = None
+        for selector in ("#viewcontent", ".board_cont", ".view_cont", "#bo_v_atc", ".bbs_view", ".board_view", "article"):
+            body_el = soup.select_one(selector)
+            if body_el and body_el.get_text(strip=True):
+                break
         body_text = body_el.get_text("\n", strip=True) if body_el else page_text
 
-        deadline, deadline_time, sched = parse_korean_date_range_or_deadline(
-            f"{title}\n{body_text}", info["postedDate"]
-        )
-        info["deadline"] = deadline
-        info["deadlineTime"] = deadline_time
-        info["scheduleDetail"] = sched
+        found = find_deadline(body_text, info["postedDate"])
+        if found:
+            info["deadline"], info["deadlineTime"], info["scheduleDetail"] = found
+            info["deadlineEstimated"] = False
+        info["ok"] = True
 
         elig, benefit = extract_Structured_fields_from_body(
             body_text, info["eligibility"], info["benefit"]
@@ -405,13 +439,20 @@ def fetch_and_analyze_notice_detail(url: str, fallback_posted: str, title: str, 
             if len(ln.strip()) > 15 and not any(skip in ln for skip in ["자바스크립트", "개인정보처리방침", "첨부파일다운로드"])
         ]
         if clean_lines:
-            info["bodySummary"] = f"[본문 분석 완료] 게시일 {info['postedTime']} | 마감 {deadline} {deadline_time}. " + " ".join(clean_lines[:2])[:150]
+            info["bodySummary"] = " ".join(clean_lines[:2])[:180]
     except Exception as exc:
         print(f"    [WARN] 상세 페이지 본문 분석 실패 ({url}): {exc}")
-        deadline, deadline_time, sched = parse_korean_date_range_or_deadline(title, info["postedDate"])
-        info["deadline"] = deadline
-        info["deadlineTime"] = deadline_time
-        info["scheduleDetail"] = sched
+
+    if info["deadlineEstimated"]:
+        # 정렬·보관용 날짜만 채우고, 화면에는 '원문 확인'으로 표시한다
+        period_end = re.findall(r"202\d[-./]\d{2}[-./]\d{2}", info["boardPeriod"])
+        if period_end:
+            info["deadline"] = re.sub(r"[./]", "-", period_end[-1])
+            info["scheduleDetail"] = f"공지 게시 종료일 {info['deadline']} · 접수 마감은 원문에서 확인"
+        else:
+            posted = datetime.date.fromisoformat(info["postedDate"])
+            info["deadline"] = (posted + datetime.timedelta(days=14)).isoformat()
+            info["scheduleDetail"] = "접수 마감은 원문에서 확인"
 
     return info
 
@@ -435,6 +476,51 @@ def extract_tags(title: str, sub_org: str, deadline: str, posted_date: str) -> L
     return tags[:4]
 
 
+def build_item(source: Dict, doc_no: str, title: str, url: str, detail: Dict) -> Dict:
+    item_type, cat_code, cat_name = classify_item_type_and_category(title, detail["bodySummary"], source["subOrg"])
+    days_since_posted = (get_today_kst() - datetime.date.fromisoformat(detail["postedDate"])).days
+    return {
+        "id": f"{source['id']}_{doc_no}",
+        "itemType": item_type,
+        "title": title,
+        "orgId": source["orgId"],
+        "orgName": source["orgName"],
+        "subOrg": source["subOrg"],
+        "category": cat_code,
+        "categoryName": cat_name,
+        "postedDate": detail["postedDate"],
+        "postedTime": detail["postedTime"],
+        "boardPeriod": detail["boardPeriod"],
+        "deadline": detail["deadline"],
+        "deadlineTime": detail["deadlineTime"],
+        "deadlineEstimated": detail["deadlineEstimated"],
+        "scheduleDetail": detail["scheduleDetail"],
+        "eligibility": detail["eligibility"],
+        "benefit": detail["benefit"],
+        "url": url,
+        "tags": extract_tags(
+            title, source["subOrg"],
+            "" if detail["deadlineEstimated"] else detail["deadline"], detail["postedDate"],
+        ),
+        "summary": detail["bodySummary"] or f"{source['subOrg']} 공지 ({detail['postedDate']} 게시).",
+        "isNew": days_since_posted <= 3,
+        "detailOk": detail["ok"],
+    }
+
+
+def repair_broken_items(items: Dict[str, Dict]) -> None:
+    """과거에 깨진 링크로 저장된 대학공지를 올바른 링크로 바꾸고 본문을 다시 분석한다."""
+    source = KNU_SOURCES[0]
+    prefix = source["id"] + "_"
+    for item_id, item in list(items.items()):
+        fixed = normalize_wbbs_url(item.get("url", ""))
+        if fixed == item.get("url") or not item_id.startswith(prefix):
+            continue
+        detail = fetch_and_analyze_notice_detail(fixed, item["postedDate"], item["title"], source["subOrg"])
+        items[item_id] = build_item(source, item_id[len(prefix):], item["title"], fixed, detail)
+        time.sleep(0.3)
+
+
 def parse_knu_wbbs(html: str, source: Dict) -> List[Dict]:
     soup = BeautifulSoup(html, "lxml")
     results = []
@@ -449,7 +535,7 @@ def parse_knu_wbbs(html: str, source: Dict) -> List[Dict]:
             continue
 
         href = link_el.get("href", "")
-        full_url = urljoin(source["listUrl"], href)
+        full_url = normalize_wbbs_url(urljoin(source["listUrl"], href))
         parsed_q = parse_qs(urlparse(full_url).query)
         doc_no = (
             parsed_q.get("btin.doc_no", [None])[0]
@@ -463,32 +549,7 @@ def parse_knu_wbbs(html: str, source: Dict) -> List[Dict]:
         fallback_posted = date_match.group(1).replace(".", "-").replace("/", "-") if date_match else today_iso
 
         detail = fetch_and_analyze_notice_detail(full_url, fallback_posted, title, source["subOrg"])
-        item_type, cat_code, cat_name = classify_item_type_and_category(title, detail["bodySummary"], source["subOrg"])
-
-        days_since_posted = (get_today_kst() - datetime.date.fromisoformat(detail["postedDate"])).days
-
-        results.append({
-            "id": f"{source['id']}_{doc_no}",
-            "itemType": item_type,
-            "title": title,
-            "orgId": source["orgId"],
-            "orgName": source["orgName"],
-            "subOrg": source["subOrg"],
-            "category": cat_code,
-            "categoryName": cat_name,
-            "postedDate": detail["postedDate"],
-            "postedTime": detail["postedTime"],
-            "boardPeriod": detail["boardPeriod"],
-            "deadline": detail["deadline"],
-            "deadlineTime": detail["deadlineTime"],
-            "scheduleDetail": detail["scheduleDetail"],
-            "eligibility": detail["eligibility"],
-            "benefit": detail["benefit"],
-            "url": full_url,
-            "tags": extract_tags(title, source["subOrg"], detail["deadline"], detail["postedDate"]),
-            "summary": detail["bodySummary"] or f"{source['subOrg']} 공지 ({detail['postedDate']} 게시).",
-            "isNew": days_since_posted <= 3
-        })
+        results.append(build_item(source, doc_no, title, full_url, detail))
         time.sleep(0.3)
     return results
 
@@ -520,31 +581,7 @@ def parse_knu_see(html: str, source: Dict) -> List[Dict]:
 
         full_url = f"https://see.knu.ac.kr/mobile/content/notice.html?fidx={fidx}"
         detail = fetch_and_analyze_notice_detail(full_url, fallback_posted, title, source["subOrg"])
-        item_type, cat_code, cat_name = classify_item_type_and_category(title, detail["bodySummary"], source["subOrg"])
-        days_since_posted = (get_today_kst() - datetime.date.fromisoformat(detail["postedDate"])).days
-
-        results.append({
-            "id": f"{source['id']}_{fidx}",
-            "itemType": item_type,
-            "title": title,
-            "orgId": source["orgId"],
-            "orgName": source["orgName"],
-            "subOrg": source["subOrg"],
-            "category": cat_code,
-            "categoryName": cat_name,
-            "postedDate": detail["postedDate"],
-            "postedTime": detail["postedTime"],
-            "boardPeriod": detail["boardPeriod"],
-            "deadline": detail["deadline"],
-            "deadlineTime": detail["deadlineTime"],
-            "scheduleDetail": detail["scheduleDetail"],
-            "eligibility": detail["eligibility"],
-            "benefit": detail["benefit"],
-            "url": full_url,
-            "tags": extract_tags(title, source["subOrg"], detail["deadline"], detail["postedDate"]),
-            "summary": detail["bodySummary"] or f"{source['subOrg']} 공지 ({detail['postedDate']} 게시).",
-            "isNew": days_since_posted <= 3
-        })
+        results.append(build_item(source, fidx, title, full_url, detail))
         time.sleep(0.3)
     return results
 
@@ -592,11 +629,17 @@ def run_crawler(output_path: str = "data/competitions.json", dry_run: bool = Fal
                 if not is_allowed_link(item.get("url", "")):
                     print(f"  └─ [SKIP] 허용되지 않은 링크: {item.get('url')!r}")
                     continue
+                old = existing_items.get(item["id"])
+                if old and not item["detailOk"] and old.get("detailOk"):
+                    continue  # 일시적인 접속 실패로 정상 분석 결과를 덮어쓰지 않음
                 existing_items[item["id"]] = item
                 new_or_updated += 1
             time.sleep(0.6)
         except Exception as exc:
             print(f"  └─ [ERROR] {src['subOrg']} 수집 중 오류: {exc}")
+
+    if not dry_run:
+        repair_broken_items(existing_items)
 
     cutoff = (get_today_kst() - datetime.timedelta(days=EXPIRED_RETENTION_DAYS)).isoformat()
     kept = [
@@ -646,14 +689,14 @@ if __name__ == "__main__":
         5. 제출기한(기한엄수): (학생→학과) 참여 신청서 제출: 2026. 11. 6.(금) 18:00까지
         ※ 붙임의 제출기한(2026. 11. 11.)은 단과대학→학생과 제출 시기로 차이가 있음
         """
-        dl1, tm1, _ = parse_korean_date_range_or_deadline(sample_body_1, "2026-11-04")
+        dl1, tm1, _ = find_deadline(sample_body_1, "2026-11-04")
         assert dl1 == "2026-11-06" and tm1 == "18:00", f"Expected 2026-11-06 18:00, got {dl1} {tm1}"
 
         sample_body_2 = """
         등록일 2026-10-07 09:12 작성자 기초교육센터 게시기간 2026-10-07 ~ 2026-11-06
         나. 공모기간: 2026. 10. 1.(목)~10. 29.(목) [4주간]
         """
-        dl2, _, _ = parse_korean_date_range_or_deadline(sample_body_2, "2026-10-07")
+        dl2, _, _ = find_deadline(sample_body_2, "2026-10-07")
         assert dl2 == "2026-10-29", f"Expected 2026-10-29, got {dl2}"
 
         print("[TEST] 공지사항 내부 본문(학생 제출기한 vs 단과대 제출기한, 공모기간 vs 게시기간) 정밀 파싱 테스트 통과!")

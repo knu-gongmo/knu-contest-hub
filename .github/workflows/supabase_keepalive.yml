@@ -1,0 +1,37 @@
+name: Supabase Keepalive
+
+# 무료 플랜은 7일간 DB 요청이 적으면 일시정지된다.
+# 공식 문서 기준이 "하루 몇 건 이상"이라 6시간마다 3건씩(하루 12건) 조회한다.
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+
+      - name: 게시판 통계 조회 (실패하면 작업도 실패로 표시)
+        shell: bash
+        run: |
+          set -euo pipefail
+          url=$(sed -nE 's/.*supabaseUrl:[[:space:]]*"([^"]+)".*/\1/p' assets/config.js | head -n 1)
+          key=$(sed -nE 's/.*supabaseAnonKey:[[:space:]]*"([^"]+)".*/\1/p' assets/config.js | head -n 1)
+          if [ -z "$url" ] || [ -z "$key" ]; then
+            echo "assets/config.js에서 Supabase 설정을 찾지 못함"
+            exit 1
+          fi
+          for i in 1 2 3; do
+            curl -fsS --retry 3 --max-time 20 -X POST "${url%/}/rest/v1/rpc/qna_public_stats" \
+              -H "apikey: $key" -H "Authorization: Bearer $key" \
+              -H "Content-Type: application/json" -d '{}'
+            echo
+            sleep 2
+          done

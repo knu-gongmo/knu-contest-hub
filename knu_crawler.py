@@ -219,8 +219,28 @@ def get_today_kst() -> datetime.date:
     return datetime.datetime.now(KST).date()
 
 
+# 수상자·합격자 발표처럼 이미 끝난 결과를 알리는 글 (뒤에 모집·신청이 이어지면 남긴다)
+RESULT_TITLE_RE = re.compile(
+    r"(?:(?:수상자|수상작|합격자|선발자|선정자|당첨자|입상자)|(?:선발|심사|선정|평가|배정|추첨|모집|대회|공모전)\s*결과)"
+    r"(?!.*(?:모집|신청|접수|등록|제출|대상))"
+    r".{0,15}(?:발표|공고|공지|명단|안내|알림|확인)"
+)
+RESULT_SUMMARY_RE = re.compile(
+    r"(?:수상자|합격자|선발자|선정자)(?:를|을)\s*(?:다음|아래|붙임).{0,12}(?:안내|발표|공고|공지|알려)"
+)
+
+
+def is_result_post(title: str, summary: str = "", has_deadline: bool = False) -> bool:
+    """결과 발표 글인지 판별한다. 본문 기준은 접수 마감일이 없는 글에만 적용한다."""
+    if RESULT_TITLE_RE.search(title):
+        return True
+    return not has_deadline and bool(RESULT_SUMMARY_RE.search(summary))
+
+
 def is_contest_post(title: str, require_keyword: bool = True) -> bool:
     clean = title.strip()
+    if is_result_post(clean):
+        return False
     if any(ex in clean for ex in EXCLUDE_KEYWORDS):
         return False
     if not require_keyword:
@@ -645,6 +665,7 @@ def run_crawler(output_path: str = "data/competitions.json", dry_run: bool = Fal
     kept = [
         it for it in existing_items.values()
         if it.get("deadline", "9999-12-31") >= cutoff and is_allowed_link(it.get("url", ""))
+        and not is_result_post(it.get("title", ""), it.get("summary", ""), not it.get("deadlineEstimated"))
     ]
 
     all_items = sorted(
@@ -698,6 +719,13 @@ if __name__ == "__main__":
         """
         dl2, _, _ = find_deadline(sample_body_2, "2026-10-07")
         assert dl2 == "2026-10-29", f"Expected 2026-10-29, got {dl2}"
+
+        for t in ("쇼츠 영상 공모전 수상자 공고", "홍보대사 합격자 공지", "멘토 모집 합격자 발표",
+                  "집중프로그램 선발자 배정 결과 확인 안내", "장학생 선발 결과 안내"):
+            assert is_result_post(t), f"결과 발표 글인데 통과됨: {t}"
+        for t in ("장학생 선발 안내", "논문 발표자 모집", "합격자 대상 기숙사 신청 안내", "연구 결과 발표 대회 참가자 모집",
+                  "1차 합격자 발표 및 2차 모집 안내", "교내 근로장학생 신청 및 선발 안내"):
+            assert not is_result_post(t), f"모집 글인데 제외됨: {t}"
 
         print("[TEST] 공지사항 내부 본문(학생 제출기한 vs 단과대 제출기한, 공모기간 vs 게시기간) 정밀 파싱 테스트 통과!")
 

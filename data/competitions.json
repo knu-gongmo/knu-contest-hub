@@ -1,36 +1,9 @@
 {
-  "lastUpdated": "2026-12-21 11:57:13 KST",
-  "referenceToday": "2026-12-21",
-  "totalCount": 27,
-  "newOrUpdatedCount": 0,
+  "lastUpdated": "2026-12-22 13:42:32 KST",
+  "referenceToday": "2026-12-22",
+  "totalCount": 28,
+  "newOrUpdatedCount": 4,
   "items": [
-    {
-      "id": "knu_main_1338933",
-      "itemType": "contest",
-      "title": "[삼성드림클래스]2027년 대학생 멘토 모집 안내",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "global",
-      "categoryName": "글로벌·대외활동",
-      "postedDate": "2026-12-07",
-      "postedTime": "2026-12-07 17:54",
-      "boardPeriod": "2026-12-07 ~ 2027-01-06",
-      "deadline": "2026-12-21",
-      "deadlineTime": "22:00",
-      "deadlineEstimated": false,
-      "scheduleDetail": "2. 서류접수: ~ 2026. 12. 21.(월) 22:00까지",
-      "eligibility": "국내 대학교(원) 재학생/휴학생(2027년 1학기 기준)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338933&btin.appl_no=000000&menu_idx=67",
-      "tags": [
-        "삼성드림클래스",
-        "12월21일마감"
-      ],
-      "summary": "취약계층 중학생에게 대학생 멘토링을 지원하는 사회공헌사업인 \"삼성드림클래스\"에서 우수한 멘토링 역량과 리더십을 갖춘 대학생 멘토를 모집하오니, 많은 관심과 신청 바랍니다.",
-      "isNew": false,
-      "detailOk": true
-    },
     {
       "id": "knu_main_1338993",
       "itemType": "contest",
@@ -305,6 +278,33 @@
       "detailOk": true
     },
     {
+      "id": "knu_main_1339070",
+      "itemType": "contest",
+      "title": "제31회 (재)부산진구장학회 일반장학생 선발 알림",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "research",
+      "categoryName": "연구·장학·학술",
+      "postedDate": "2026-12-21",
+      "postedTime": "2026-12-21 10:06",
+      "boardPeriod": "2026-12-21 ~ 2027-01-16",
+      "deadline": "2027-01-15",
+      "deadlineTime": "",
+      "deadlineEstimated": false,
+      "scheduleDetail": "1. 접수 기간: 2027. 1. 6.(수) ~ 1. 15.(금)",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1339070&btin.appl_no=000000&menu_idx=67",
+      "tags": [
+        "1월15일마감",
+        "장학"
+      ],
+      "summary": "재단법인 부산진구장학회에서 제31회 일반장학생 선발 예정이오니, 관심있는 학생들은 기한 내 신청하시기 바랍니다. 1. 접수 기간: 2027. 1. 6.(수) ~ 1. 15.(금)",
+      "isNew": true,
+      "detailOk": true
+    },
+    {
       "id": "knu_main_1339063",
       "itemType": "contest",
       "title": "2027학년도 2학기 외국대학 파견 복수학위 프로그램 참가자 모집 안내",
@@ -327,7 +327,7 @@
         "1월20일마감"
       ],
       "summary": "경북대학교 국제처에서 「2027학년도 2학기 외국대학 파견 복수학위 프로그램」 참가자를 모집하오니 해외대학 수학과 학위 취득에 관심 있는 본교 학생들의 많은 참여 바랍니다. - 지원서 접수 및 제출: 2027. 1. 13.(수) 09:00~1. 20.(수) 24:00",
-      "isNew": true,
+      "isNew": false,
       "detailOk": true
     },
     {
@@ -353,7 +353,7 @@
         "1월20일마감"
       ],
       "summary": "경북대학교 국제처에서 「2027학년도 2학기 외국대학 파견 교환학생」 모집을 안내하오니 교환학생으로서 해외대학 수학에 관심 있는 본교생의 많은 지원 바랍니다. - 지원 대상: 본교 학부 재학생 및 휴학생(누적 평점 3.0/4.5 이상)",
-      "isNew": true,
+      "isNew": false,
       "detailOk": true
     },
     {
@@ -406,7 +406,7 @@
         "2월12일마감"
       ],
       "summary": "국제처에서는 우리 대학 우수 인재의 글로벌 역량 강화를 위해 「해외 명문대학 썸머스쿨 프로그램」을 추진하고 있습니다. 명문대 수학에 관심이 있는 본교 학생들의 많은 참여 바랍니다. 1. 파견대학: 미국 예일대학교, UC 버클리",
-      "isNew": true,
+      "isNew": false,
       "detailOk": true
     },
     {
@@ -732,6 +732,33 @@
         "12월11일마감"
       ],
       "summary": "교수학습센터에서는 학부 수업 참여 학생들을 대상으로 수업 참여 경험을 에세이 및 숏폼으로 제작.공유함으로써 우수 수업 사례 발굴을 위해 <제20회 별빛수기 공모전(부제: 다시 듣고 싶은 수업 에세이 / 숏폼 공모전)> 을 진행합니다. 2026학년도 1, 2학기 수강한 학부 개설 강좌 중 자신의 학습에 도움이 되었거나, 친",
+      "isNew": false,
+      "detailOk": true
+    },
+    {
+      "id": "knu_main_1338933",
+      "itemType": "contest",
+      "title": "[삼성드림클래스]2027년 대학생 멘토 모집 안내",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-12-07",
+      "postedTime": "2026-12-07 17:54",
+      "boardPeriod": "2026-12-07 ~ 2027-01-06",
+      "deadline": "2026-12-21",
+      "deadlineTime": "22:00",
+      "deadlineEstimated": false,
+      "scheduleDetail": "2. 서류접수: ~ 2026. 12. 21.(월) 22:00까지",
+      "eligibility": "국내 대학교(원) 재학생/휴학생(2027년 1학기 기준)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338933&btin.appl_no=000000&menu_idx=67",
+      "tags": [
+        "삼성드림클래스",
+        "12월21일마감"
+      ],
+      "summary": "취약계층 중학생에게 대학생 멘토링을 지원하는 사회공헌사업인 \"삼성드림클래스\"에서 우수한 멘토링 역량과 리더십을 갖춘 대학생 멘토를 모집하오니, 많은 관심과 신청 바랍니다.",
       "isNew": false,
       "detailOk": true
     }

@@ -1,35 +1,9 @@
 {
-  "lastUpdated": "2026-12-23 12:54:03 KST",
-  "referenceToday": "2026-12-23",
-  "totalCount": 30,
-  "newOrUpdatedCount": 3,
+  "lastUpdated": "2026-12-24 12:57:25 KST",
+  "referenceToday": "2026-12-24",
+  "totalCount": 29,
+  "newOrUpdatedCount": 0,
   "items": [
-    {
-      "id": "knu_main_1338993",
-      "itemType": "contest",
-      "title": "2026년 경북대학교생활협동조합 제20차 근로장학생 모집 공고",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "research",
-      "categoryName": "연구·장학·학술",
-      "postedDate": "2026-12-14",
-      "postedTime": "2026-12-14 15:03",
-      "boardPeriod": "2026-12-14 ~ 2026-12-23",
-      "deadline": "2026-12-23",
-      "deadlineTime": "",
-      "deadlineEstimated": true,
-      "scheduleDetail": "공지 게시 종료일 2026-12-23 · 접수 마감은 원문에서 확인",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338993&btin.appl_no=000000&menu_idx=67",
-      "tags": [
-        "장학"
-      ],
-      "summary": "2026년 경북대학교생활협동조합 제20차 근로장학생 모집 공고 2026-12-14 15:03",
-      "isNew": false,
-      "detailOk": true
-    },
     {
       "id": "knu_main_1338823",
       "itemType": "event",
@@ -465,33 +439,6 @@
       "detailOk": true
     },
     {
-      "id": "knu_festa_2026",
-      "itemType": "event",
-      "title": "개교 80주년 기념 「2026 KNU 연구 페스티벌」 (포럼·AI토크콘서트·성과전시)",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대학교 대학본부 · 연구산학처",
-      "category": "event",
-      "categoryName": "교내행사·특강·페스티벌",
-      "postedDate": "2026-11-04",
-      "postedTime": "2026-11-04 09:30",
-      "boardPeriod": "2026-11-04 ~ 2026-12-02",
-      "deadline": "2026-11-23",
-      "deadlineTime": "18:00",
-      "scheduleDetail": "11.12 AX포럼 → 11.13 논문대회 → 11.18 융합연구원 발표 → 11.23 김상균 교수 AI 토크콘서트 → 11.24 안전페스티벌 → 11.26 캡스톤전시 → 12.02 BK21포럼",
-      "eligibility": "경북대학교 학부생, 대학원생, 연구원 및 교직원 전체",
-      "benefit": "해외 석학 초청 강연, 경희대 김상균 교수 AI 토크콘서트(11.23) 무료 참관",
-      "url": "https://knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=28&btin.bbs_cde=28&btin.doc_no=1338715&btin.appl_no=000000&menu_idx=166",
-      "tags": [
-        "오늘게시",
-        "KNU연구페스티벌",
-        "11월23일AI토크콘서트",
-        "개교80주년"
-      ],
-      "summary": "[본문 분석 완료] 2026-11-04 게시(doc_no=1338715). 11월 한 달간 AX 시대 교수회 포럼(11.12), 신기술 신산업 AI 토크 콘서트(11.23), 연구실안전 페스티벌(11.24), 캡스톤 전시(11.26)가 이어집니다.",
-      "isNew": true
-    },
-    {
       "id": "knu_main_1338722",
       "itemType": "contest",
       "title": "2027학년도 IBEC 비학위과정(공개강좌) 3기 신입생 모집 안내",
@@ -814,6 +761,32 @@
         "12월21일마감"
       ],
       "summary": "취약계층 중학생에게 대학생 멘토링을 지원하는 사회공헌사업인 \"삼성드림클래스\"에서 우수한 멘토링 역량과 리더십을 갖춘 대학생 멘토를 모집하오니, 많은 관심과 신청 바랍니다.",
+      "isNew": false,
+      "detailOk": true
+    },
+    {
+      "id": "knu_main_1338993",
+      "itemType": "contest",
+      "title": "2026년 경북대학교생활협동조합 제20차 근로장학생 모집 공고",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "research",
+      "categoryName": "연구·장학·학술",
+      "postedDate": "2026-12-14",
+      "postedTime": "2026-12-14 15:03",
+      "boardPeriod": "2026-12-14 ~ 2026-12-23",
+      "deadline": "2026-12-23",
+      "deadlineTime": "",
+      "deadlineEstimated": true,
+      "scheduleDetail": "공지 게시 종료일 2026-12-23 · 접수 마감은 원문에서 확인",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338993&btin.appl_no=000000&menu_idx=67",
+      "tags": [
+        "장학"
+      ],
+      "summary": "2026년 경북대학교생활협동조합 제20차 근로장학생 모집 공고 2026-12-14 15:03",
       "isNew": false,
       "detailOk": true
     }

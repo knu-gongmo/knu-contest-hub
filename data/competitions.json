@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-26 12:42:12 KST",
-  "referenceToday": "2026-12-26",
-  "totalCount": 30,
+  "lastUpdated": "2026-12-27 12:13:04 KST",
+  "referenceToday": "2026-12-27",
+  "totalCount": 29,
   "newOrUpdatedCount": 4,
   "items": [
     {
@@ -273,7 +273,7 @@
         "장학"
       ],
       "summary": "우양재단에서 2027년 신규장학생(마루·나래·다솜)을 모집하오니, 관심있는 학생들은 기한 내 신청하시기 바랍니다. 1. 접수 기한: ~2027. 1. 15.(금)",
-      "isNew": true,
+      "isNew": false,
       "detailOk": true
     },
     {
@@ -433,32 +433,6 @@
         "2월12일마감"
       ],
       "summary": "국제처에서는 우리 대학 우수 인재의 글로벌 역량 강화를 위해 「해외 명문대학 썸머스쿨 프로그램」을 추진하고 있습니다. 명문대 수학에 관심이 있는 본교 학생들의 많은 참여 바랍니다. 1. 파견대학: 미국 예일대학교, UC 버클리",
-      "isNew": false,
-      "detailOk": true
-    },
-    {
-      "id": "knu_main_1338722",
-      "itemType": "contest",
-      "title": "2027학년도 IBEC 비학위과정(공개강좌) 3기 신입생 모집 안내",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "hackathon",
-      "categoryName": "해커톤·AI·SW",
-      "postedDate": "2026-11-05",
-      "postedTime": "2026-11-05 11:45",
-      "boardPeriod": "2026-11-05 ~ 2026-11-30",
-      "deadline": "2026-11-26",
-      "deadlineTime": "17:00",
-      "deadlineEstimated": false,
-      "scheduleDetail": "- 원서접수 기간: 2026. 11. 9.(월) 09:00 ~ 11.26.(목) 17:00 (E-Mail 제출)",
-      "eligibility": "- 지원자격 및 내용: 붙임파일 참조",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338722&btin.appl_no=000000&menu_idx=67",
-      "tags": [
-        "11월26일마감"
-      ],
-      "summary": "2027학년도 IBEC 비학위과정(공개강좌) 3기 신입생 모집요강을 붙임과 같이 안내합니다. - 원서접수 기간: 2026. 11. 9.(월) 09:00 ~ 11.26.(목) 17:00 (E-Mail 제출)",
       "isNew": false,
       "detailOk": true
     },

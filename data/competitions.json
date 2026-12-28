@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-27 12:13:04 KST",
-  "referenceToday": "2026-12-27",
-  "totalCount": 29,
-  "newOrUpdatedCount": 4,
+  "lastUpdated": "2026-12-28 12:44:47 KST",
+  "referenceToday": "2026-12-28",
+  "totalCount": 28,
+  "newOrUpdatedCount": 0,
   "items": [
     {
       "id": "knu_main_1338906",
@@ -433,35 +433,6 @@
         "2월12일마감"
       ],
       "summary": "국제처에서는 우리 대학 우수 인재의 글로벌 역량 강화를 위해 「해외 명문대학 썸머스쿨 프로그램」을 추진하고 있습니다. 명문대 수학에 관심이 있는 본교 학생들의 많은 참여 바랍니다. 1. 파견대학: 미국 예일대학교, UC 버클리",
-      "isNew": false,
-      "detailOk": true
-    },
-    {
-      "id": "knu_main_1338757",
-      "itemType": "contest",
-      "title": "[글로벌교육센터][토익]1:1 전화·화상 외국어 프로그램 모집",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "global",
-      "categoryName": "글로벌·대외활동",
-      "postedDate": "2026-11-11",
-      "postedTime": "2026-11-11 13:19",
-      "boardPeriod": "2026-11-11 ~ 2026-12-11",
-      "deadline": "2026-11-27",
-      "deadlineTime": "",
-      "deadlineEstimated": false,
-      "scheduleDetail": "◎ 접수 기간: 2026. 11. 3.(화) ~ 2026. 11. 27.(금)",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338757&btin.appl_no=000000&menu_idx=67",
-      "tags": [
-        "글로벌교육센터",
-        "토익",
-        "11월27일마감",
-        "글로벌"
-      ],
-      "summary": "경북대 1:1 전화·화상 외국어 프로그램 모집 원하는 시간에, 나에게 딱 맞는 1:1 맞춤 수업!개인별 수준과 학습 목적에 맞춰",
       "isNew": false,
       "detailOk": true
     },

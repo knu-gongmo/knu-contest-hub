@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-28 12:44:47 KST",
-  "referenceToday": "2026-12-28",
-  "totalCount": 28,
-  "newOrUpdatedCount": 0,
+  "lastUpdated": "2026-12-29 14:09:39 KST",
+  "referenceToday": "2026-12-29",
+  "totalCount": 30,
+  "newOrUpdatedCount": 4,
   "items": [
     {
       "id": "knu_main_1338906",
@@ -277,6 +277,32 @@
       "detailOk": true
     },
     {
+      "id": "knu_main_1339115",
+      "itemType": "event",
+      "title": "[진로취업과] 2026학년도 동계 실전 스피치 특강 ‘VOICE - 말의 힘’",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "event",
+      "categoryName": "교내행사·특강·페스티벌",
+      "postedDate": "2026-12-28",
+      "postedTime": "2026-12-28 09:20",
+      "boardPeriod": "2026-12-28 ~ 2027-01-19",
+      "deadline": "2027-01-19",
+      "deadlineTime": "",
+      "deadlineEstimated": true,
+      "scheduleDetail": "공지 게시 종료일 2027-01-19 · 접수 마감은 원문에서 확인",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1339115&btin.appl_no=000000&menu_idx=67",
+      "tags": [
+        "진로취업과"
+      ],
+      "summary": "면접장에만 들어가면 목소리가 떨리고, 준비한 답변이 머릿속에서 사라지나요? 'VOICE – 말의 힘'은 면접과 스피치에 자신이 없는 학생을 위한 실전 훈련 프로그램입니다.",
+      "isNew": true,
+      "detailOk": true
+    },
+    {
       "id": "knu_main_1339063",
       "itemType": "contest",
       "title": "2027학년도 2학기 외국대학 파견 복수학위 프로그램 참가자 모집 안내",
@@ -408,6 +434,32 @@
       ],
       "summary": "재단법인 함경북도장학회에서 2027학년도 제60차 장학생을 모집하오니, 관심있는 학생들은 기한내 신청하시기 바랍니다. 1. 신청 기간: 2027. 1. 18.(월) ~ 1. 22.(금) * 제출 마감일 우체국 소인분에 한함",
       "isNew": false,
+      "detailOk": true
+    },
+    {
+      "id": "knu_main_1339116",
+      "itemType": "contest",
+      "title": "[진로취업과] 2026학년도 진로취업과 비교과 웹툰 후기 공모전 「KNU 진로툰」",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-12-28",
+      "postedTime": "2026-12-28 09:22",
+      "boardPeriod": "2026-12-28 ~ 2027-01-22",
+      "deadline": "2027-01-22",
+      "deadlineTime": "",
+      "deadlineEstimated": true,
+      "scheduleDetail": "공지 게시 종료일 2027-01-22 · 접수 마감은 원문에서 확인",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1339116&btin.appl_no=000000&menu_idx=67",
+      "tags": [
+        "진로취업과"
+      ],
+      "summary": "[KNU 진로툰] 2026학년도 진로취업과 비교과 웹툰 후기 공모전 2026년 진로취업과 비교과 프로그램 참여 경험을 웹툰으로 자유롭게 표현해 주세요.",
+      "isNew": true,
       "detailOk": true
     },
     {

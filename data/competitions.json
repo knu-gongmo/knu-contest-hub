@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-29 14:09:39 KST",
-  "referenceToday": "2026-12-29",
-  "totalCount": 30,
-  "newOrUpdatedCount": 4,
+  "lastUpdated": "2026-12-30 12:59:20 KST",
+  "referenceToday": "2026-12-30",
+  "totalCount": 32,
+  "newOrUpdatedCount": 5,
   "items": [
     {
       "id": "knu_main_1338906",
@@ -486,6 +486,60 @@
       ],
       "summary": "국제처에서는 우리 대학 우수 인재의 글로벌 역량 강화를 위해 「해외 명문대학 썸머스쿨 프로그램」을 추진하고 있습니다. 명문대 수학에 관심이 있는 본교 학생들의 많은 참여 바랍니다. 1. 파견대학: 미국 예일대학교, UC 버클리",
       "isNew": false,
+      "detailOk": true
+    },
+    {
+      "id": "knu_main_1339139",
+      "itemType": "contest",
+      "title": "[상주/생활관] 2027학년도 1학기 신입생 생활관생 모집 공고",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-12-30",
+      "postedTime": "2026-12-30 09:18",
+      "boardPeriod": "2026-12-30 ~ 2027-02-28",
+      "deadline": "2027-02-28",
+      "deadlineTime": "",
+      "deadlineEstimated": true,
+      "scheduleDetail": "공지 게시 종료일 2027-02-28 · 접수 마감은 원문에서 확인",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1339139&btin.appl_no=000000&menu_idx=67",
+      "tags": [
+        "오늘게시",
+        "상주/생활관"
+      ],
+      "summary": "공지사항 확인 생활관 분관 홈페이지 : https://dorm.knu.ac.kr/scdorm/",
+      "isNew": true,
+      "detailOk": true
+    },
+    {
+      "id": "knu_main_1339138",
+      "itemType": "contest",
+      "title": "[상주/생활관] 2027학년도 1학기 재학생 생활관생 모집 공고",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-12-30",
+      "postedTime": "2026-12-30 09:18",
+      "boardPeriod": "2026-12-30 ~ 2027-02-28",
+      "deadline": "2027-02-28",
+      "deadlineTime": "",
+      "deadlineEstimated": true,
+      "scheduleDetail": "공지 게시 종료일 2027-02-28 · 접수 마감은 원문에서 확인",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1339138&btin.appl_no=000000&menu_idx=67",
+      "tags": [
+        "오늘게시",
+        "상주/생활관"
+      ],
+      "summary": "공지사항 확인 생활관 분관 홈페이지 : https://dorm.knu.ac.kr/scdorm/",
+      "isNew": true,
       "detailOk": true
     },
     {

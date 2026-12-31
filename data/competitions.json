@@ -1,38 +1,9 @@
 {
-  "lastUpdated": "2026-12-30 12:59:20 KST",
-  "referenceToday": "2026-12-30",
+  "lastUpdated": "2026-12-31 13:08:27 KST",
+  "referenceToday": "2026-12-31",
   "totalCount": 32,
-  "newOrUpdatedCount": 5,
+  "newOrUpdatedCount": 0,
   "items": [
-    {
-      "id": "knu_main_1338906",
-      "itemType": "contest",
-      "title": "[글로벌교육센터][토익]2027년 1월 1:1 전화·화상 외국어 프로그램 모집",
-      "orgId": "knu_main",
-      "orgName": "대학본부·학생처",
-      "subOrg": "경북대 대학공지",
-      "category": "global",
-      "categoryName": "글로벌·대외활동",
-      "postedDate": "2026-12-03",
-      "postedTime": "2026-12-03 11:54",
-      "boardPeriod": "2026-12-03 ~ 2027-01-02",
-      "deadline": "2026-12-30",
-      "deadlineTime": "",
-      "deadlineEstimated": false,
-      "scheduleDetail": "◎ 접수 기간: 2026. 12. 2.(수) ~ 2026. 12. 30.(수)",
-      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
-      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
-      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338906&btin.appl_no=000000&menu_idx=67",
-      "tags": [
-        "글로벌교육센터",
-        "토익",
-        "12월30일마감",
-        "글로벌"
-      ],
-      "summary": "경북대 1:1 전화·화상 외국어 프로그램 모집 원하는 시간에, 나에게 딱 맞는 1:1 맞춤 수업!개인별 수준과 학습 목적에 맞춰",
-      "isNew": false,
-      "detailOk": true
-    },
     {
       "id": "knu_main_1338779",
       "itemType": "contest",
@@ -865,6 +836,35 @@
         "글로벌"
       ],
       "summary": "[토익]2026학년도 겨울방학 공인어학 특강 수강생 모집 경북대학교 글로벌교육센터에서 2026학년도 겨울방학 공인어학 특강 수강생을 모집합니다.",
+      "isNew": false,
+      "detailOk": true
+    },
+    {
+      "id": "knu_main_1338906",
+      "itemType": "contest",
+      "title": "[글로벌교육센터][토익]2027년 1월 1:1 전화·화상 외국어 프로그램 모집",
+      "orgId": "knu_main",
+      "orgName": "대학본부·학생처",
+      "subOrg": "경북대 대학공지",
+      "category": "global",
+      "categoryName": "글로벌·대외활동",
+      "postedDate": "2026-12-03",
+      "postedTime": "2026-12-03 11:54",
+      "boardPeriod": "2026-12-03 ~ 2027-01-02",
+      "deadline": "2026-12-30",
+      "deadlineTime": "",
+      "deadlineEstimated": false,
+      "scheduleDetail": "◎ 접수 기간: 2026. 12. 2.(수) ~ 2026. 12. 30.(수)",
+      "eligibility": "경북대학교 재학생 (상세 요강 원문 참조)",
+      "benefit": "원문 공고문 시상 내역 및 지원 혜택 참조",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/viewBtin.action?bbs_cde=1&btin.bbs_cde=1&btin.doc_no=1338906&btin.appl_no=000000&menu_idx=67",
+      "tags": [
+        "글로벌교육센터",
+        "토익",
+        "12월30일마감",
+        "글로벌"
+      ],
+      "summary": "경북대 1:1 전화·화상 외국어 프로그램 모집 원하는 시간에, 나에게 딱 맞는 1:1 맞춤 수업!개인별 수준과 학습 목적에 맞춰",
       "isNew": false,
       "detailOk": true
     }
